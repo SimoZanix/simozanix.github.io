@@ -87,10 +87,16 @@
       margin-bottom: 0.75rem;
     }
 
+    .badges {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
     .badge {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 600;
-      padding: 0.25rem 0.65rem;
+      padding: 0.25rem 0.6rem;
       border-radius: 999px;
       text-transform: uppercase;
       letter-spacing: 0.04em;
@@ -221,6 +227,18 @@
       pointer-events: none;
     }
 
+    /* Gruppo doppi pulsanti affiancati */
+    .btn-group {
+      display: flex;
+      gap: 0.6rem;
+    }
+
+    .btn-group .btn {
+      flex: 1;
+      padding: 0.75rem 0.4rem;
+      font-size: 0.83rem;
+    }
+
     .note {
       margin-top: 3rem;
       padding: 1.25rem;
@@ -343,12 +361,15 @@
         </a>
       </article>
 
-      <!-- APP 3: KeyLock (Android) -->
+      <!-- APP 3: KeyLock (Android & Windows) -->
       <article class="card">
         <div>
           <div class="card-header">
-            <span class="badge android">Android</span>
-            <span class="version">v1.0.0 • 56.9 MB</span>
+            <div class="badges">
+              <span class="badge android">Android</span>
+              <span class="badge desktop">Windows</span>
+            </div>
+            <span class="version">v1.0.0</span>
           </div>
           <h2>KeyLock</h2>
           <p>Free, fast, and secure password manager with local backup and restore support.</p>
@@ -356,18 +377,23 @@
           <details class="more-info">
             <summary>More info</summary>
             <div class="more-info-content">
-              <p>Store and manage all your credentials safely encrypted on your device, with zero subscriptions or cloud dependencies.</p>
+              <p>Store and manage all your credentials safely encrypted across mobile and desktop, with zero subscriptions or cloud dependencies.</p>
               <ul>
                 <li>Save, organize, and retrieve your passwords quickly and securely.</li>
-                <li>Export encrypted backups of your vault and restore them anytime.</li>
-                <li>100% free and offline-first for complete privacy.</li>
+                <li>Export encrypted backups of your vault and restore or transfer them between Android and Windows.</li>
+                <li>Available for Android (56.9 MB) and Windows 10/11 (64-bit).</li>
               </ul>
             </div>
           </details>
         </div>
-        <a href="https://github.com/SimoZanix/my-apps-download/releases/download/keylock-v1.0.0/KeyLock-v1.0.0.apk" class="btn">
-          Download APK
-        </a>
+        <div class="btn-group">
+          <a href="https://github.com/SimoZanix/my-apps-download/releases/download/keylock-v1.0.0/KeyLock-v1.0.0.apk" class="btn">
+            Download APK
+          </a>
+          <a href="https://github.com/SimoZanix/my-apps-download/releases/download/KeyLock_Setup_v1.0.0/KeyLock_Setup_v1.0.0.exe" class="btn">
+            Download EXE
+          </a>
+        </div>
       </article>
 
       <!-- APP 4: MyGroupLinks (Chrome Extension) -->
