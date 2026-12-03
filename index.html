@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SimoZanix — App & Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --border: #262b36;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --badge-android: #10b981;
+      --badge-desktop: #8b5cf6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Lexend', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding-top: 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .badge.android {
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--badge-android);
+    }
+
+    .badge.desktop {
+      background: rgba(139, 92, 246, 0.15);
+      color: var(--badge-desktop);
+    }
+
+    .version {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn.disabled {
+      background: #262b36;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .note {
+      margin-top: 3rem;
+      padding: 1.25rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .note strong {
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SimoZanix Apps</h1>
+      <p>Raccolta ufficiale delle mie applicazioni mobile e desktop. Download diretti, gratuiti e senza pubblicità.</p>
+    </header>
+
+    <main class="grid">
+      <!-- APP 1: MyCalorieTracker (GIÀ ATTIVA) -->
+      <article class="card">
+        <div>
+          <div class="card-header">
+            <span class="badge android">Android</span>
+            <span class="version">v1.0.0 • 49.9 MB</span>
+          </div>
+          <h2>MyCalorieTracker</h2>
+          <p>Applicazione mobile per il monitoraggio delle calorie e dei macronutrienti giornalieri.</p>
+        </div>
+        <a href="https://github.com/SimoZanix/my-apps-download/releases/download/mycalorietracker-v1.0.0/MyCalorieTracker-v1.0.0.apk" class="btn">
+          Scarica APK
+        </a>
+      </article>
+
+      <!-- ESEMPIO APP 2 (Duplica questo blocco per ogni nuova app) -->
+      <article class="card">
+        <div>
+          <div class="card-header">
+            <span class="badge desktop">Windows</span>
+            <span class="version">In arrivo</span>
+          </div>
+          <h2>Prossima App Desktop</h2>
+          <p>Descrizione breve del programma per PC e delle sue funzioni principali.</p>
+        </div>
+        <a href="#" class="btn disabled">Presto disponibile</a>
+      </article>
+    </main>
+
+    <div class="note">
+      <strong>Nota per l'installazione:</strong> Su Android potrebbe essere necessario consentire l'installazione da <em>Origini sconosciute</em> nelle impostazioni del browser. Su Windows, in caso di avviso SmartScreen, clicca su <em>Ulteriori informazioni → Esegui comunque</em>.
+    </div>
+  </div>
+</body>
+</html>
