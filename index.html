@@ -59,6 +59,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
       gap: 1.5rem;
+      align-items: start;
     }
 
     .card {
@@ -118,10 +119,64 @@
       margin-bottom: 0.5rem;
     }
 
-    .card p {
+    .card > div > p {
       color: var(--muted);
       font-size: 0.9rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    /* Sezione espandibile More Info */
+    details.more-info {
+      margin-bottom: 1.25rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+
+    details.more-info summary {
+      list-style: none;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      user-select: none;
+      transition: color 0.2s ease;
+    }
+
+    details.more-info summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.more-info summary::before {
+      content: "▸";
+      font-size: 0.85rem;
+      transition: transform 0.2s ease;
+    }
+
+    details.more-info[open] summary::before {
+      transform: rotate(90deg);
+    }
+
+    details.more-info summary:hover {
+      color: var(--accent-hover);
+    }
+
+    .more-info-content {
+      margin-top: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .more-info-content ul {
+      margin-top: 0.5rem;
+      padding-left: 1.1rem;
+    }
+
+    .more-info-content li {
+      margin-bottom: 0.3rem;
     }
 
     .btn {
@@ -180,6 +235,18 @@
           </div>
           <h2>MyCalorieTracker</h2>
           <p>Mobile application for tracking daily calories and macronutrients.</p>
+
+          <details class="more-info">
+            <summary>More info</summary>
+            <div class="more-info-content">
+              <p>A lightweight, offline-first nutrition tracker designed to log meals quickly without subscriptions or ads.</p>
+              <ul>
+                <li>Calculate calories and macros (proteins, carbs, fats) by portion weight.</li>
+                <li>Save custom foods and daily meal logs locally on your device.</li>
+                <li>Set personalized daily intake targets and monitor progress.</li>
+              </ul>
+            </div>
+          </details>
         </div>
         <a href="https://github.com/SimoZanix/my-apps-download/releases/download/mycalorietracker-v1.0.0/MyCalorieTracker-v1.0.0.apk" class="btn">
           Download APK
