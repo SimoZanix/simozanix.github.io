@@ -60,7 +60,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
       gap: 1.5rem;
-      align-items: start;
+      align-items: stretch;
     }
 
     .card {
@@ -68,6 +68,7 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 1.5rem;
+      min-height: 295px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -128,6 +129,7 @@
     .card > div > p {
       color: var(--muted);
       font-size: 0.9rem;
+      min-height: 4.3rem;
       margin-bottom: 1rem;
     }
 
@@ -222,6 +224,51 @@
     .note strong {
       color: var(--text);
     }
+
+    /* Sezione Support & Bug Report */
+    .support-box {
+      margin-top: 1.25rem;
+      padding: 1.5rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .support-text h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: var(--text);
+    }
+
+    .support-text p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .btn-outline {
+      display: inline-block;
+      padding: 0.65rem 1.2rem;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      background: rgba(59, 130, 246, 0.08);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--accent);
+      color: #fff;
+    }
   </style>
 </head>
 <body>
@@ -308,7 +355,7 @@
             </div>
           </details>
         </div>
-        <a href="INSERISCI_QUI_IL_LINK_DEL_CHROME_WEB_STORE" target="_blank" rel="noopener noreferrer" class="btn">
+        <a href="https://chromewebstore.google.com/search/MyGroupLinks" target="_blank" rel="noopener noreferrer" class="btn">
           Open in Chrome Web Store ↗
         </a>
       </article>
@@ -329,6 +376,16 @@
     <div class="note">
       <strong>Installation note:</strong> On Android, you may need to allow installation from <em>Unknown sources</em> in your browser settings. On Windows, if a SmartScreen warning appears, click <em>More info → Run anyway</em>.
     </div>
+
+    <section class="support-box">
+      <div class="support-text">
+        <h3>Need help or found a bug?</h3>
+        <p>Report an issue, suggest a new feature, or share feedback on any of the apps.</p>
+      </div>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScJuP7xmVnE_KB-f9mRxWUGJ-gj9_DspgPHElfpg7OXEtlXfw/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-outline">
+        Report an Issue ↗
+      </a>
+    </section>
   </div>
 </body>
 </html>
